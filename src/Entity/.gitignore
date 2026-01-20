@@ -1,0 +1,11 @@
+# Symfony
+/var/
+/vendor/
+/public/bundles/
+/node_modules/
+/.env.local
+/.env.local.php
+/.env.*.local
+/.phpunit.result.cache
+/.idea
+/.vscode
